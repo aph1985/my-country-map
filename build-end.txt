@@ -1,0 +1,60 @@
+    t =    15.11s Waiting 2.0s for "South Africa" StaticText to exist
+    t =    16.16s     Checking `Expect predicate `existsNoRetry == 1` for object "South Africa" StaticText`
+    t =    16.16s         Checking existence of `"South Africa" StaticText`
+    t =    16.25s         Capturing element debug description
+    t =    17.12s     Checking `Expect predicate `existsNoRetry == 1` for object "South Africa" StaticText`
+    t =    17.12s         Checking existence of `"South Africa" StaticText`
+    t =    17.19s         Capturing element debug description
+    t =    17.20s     Checking existence of `"South Africa" StaticText`
+    t =    17.26s Collecting debug information to assist test failure triage
+    t =    17.26s     Requesting snapshot of accessibility hierarchy for app with pid 8563
+    t =    17.41s Tear Down
+Test Case '-[UITests.AppUITests testPhotosSuggestCountries]' passed (17.660 seconds).
+Test Case '-[UITests.AppUITests testTickingACountryAndUndoing]' started.
+    t =     0.00s Start Test at 2026-12-26 02:58:54.232
+    t =     0.04s Set Up
+    t =     0.04s Open anujph.countrymap
+    t =     0.04s     Launch anujph.countrymap
+    t =     0.04s         Terminate anujph.countrymap:8563
+2026-12-26 02:58:55.307 xcodebuild[2971:14319] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-26 02:58:55.307 xcodebuild[2971:14319] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.69s         Setting up automation session
+    t =     4.57s         Wait for anujph.countrymap to idle
+    t =     7.51s Waiting 20.0s for "Been to Algeria" Button to exist
+    t =     8.56s     Checking `Expect predicate `existsNoRetry == 1` for object "Been to Algeria" Button`
+    t =     8.56s         Checking existence of `"Been to Algeria" Button`
+    t =     8.86s Tap "Been to Algeria" Button
+    t =     8.86s     Wait for anujph.countrymap to idle
+    t =     8.87s     Find the "Been to Algeria" Button
+    t =     9.01s     Check for interrupting elements affecting "circle" Button
+    t =     9.09s     Synthesize event
+    t =     9.41s     Wait for anujph.countrymap to idle
+    t =    10.01s Waiting 5.0s for "Algeria marked as been" StaticText to exist
+    t =    11.05s     Checking `Expect predicate `existsNoRetry == 1` for object "Algeria marked as been" StaticText`
+    t =    11.05s         Checking existence of `"Algeria marked as been" StaticText`
+    t =    11.18s Find the "circle" Button
+    t =    11.31s Tap "Undo" Button
+    t =    11.31s     Wait for anujph.countrymap to idle
+    t =    11.32s     Find the "Undo" Button
+    t =    11.44s     Check for interrupting elements affecting "Undo" Button
+    t =    11.58s     Synthesize event
+    t =    11.89s     Wait for anujph.countrymap to idle
+    t =    11.90s Find the "checkmark.circle.fill" Button
+    t =    12.21s Tear Down
+Test Case '-[UITests.AppUITests testTickingACountryAndUndoing]' passed (12.482 seconds).
+Test Suite 'AppUITests' passed at 2026-12-26 02:59:06.715.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 49.251 (49.255) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-26 02:59:06.715.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 49.251 (49.255) seconds
+Test Suite 'All tests' passed at 2026-12-26 02:59:06.716.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 49.251 (49.257) seconds
+2026-12-26 02:59:07.489 xcodebuild[2971:14319] [MT] IDETestOperationsObserverDebug: 106.718 elapsed -- Testing started completed.
+2026-12-26 02:59:07.490 xcodebuild[2971:14319] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-26 02:59:07.490 xcodebuild[2971:14319] [MT] IDETestOperationsObserverDebug: 106.718 sec, +106.718 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/_temp/build/Logs/Test/Test-MyCountryMap-2026.12.26_02-55-12-+0000.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started
